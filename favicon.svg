@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<circle cx="32" cy="32" r="31" fill="#7a3d1f"/>
+<circle cx="31" cy="31" r="29.5" fill="#a85a2e"/>
+<circle cx="32" cy="32" r="25.5" fill="#b80a35"/>
+<path d="M46 10.7A25.5 25.5 0 1 0 17 52.6C36 55 54 36 46 10.700z" fill="#e02850"/>
+<g transform="translate(21 19) rotate(12)"><rect x="-4.0" y="-4.0" width="8" height="8" rx="1.6" fill="#5c0630"/><rect x="-4.0" y="-4.0" width="6" height="6" rx="1.4" fill="#96145a"/></g>
+<g transform="translate(33 27) rotate(-15)"><rect x="-4.0" y="-4.0" width="8" height="8" rx="1.6" fill="#5c0630"/><rect x="-4.0" y="-4.0" width="6" height="6" rx="1.4" fill="#96145a"/></g>
+<g transform="translate(47 32) rotate(20)"><rect x="-4.0" y="-4.0" width="8" height="8" rx="1.6" fill="#5c0630"/><rect x="-4.0" y="-4.0" width="6" height="6" rx="1.4" fill="#96145a"/></g>
+<g transform="translate(40 48) rotate(-8)"><rect x="-4.0" y="-4.0" width="8" height="8" rx="1.6" fill="#5c0630"/><rect x="-4.0" y="-4.0" width="6" height="6" rx="1.4" fill="#96145a"/></g>
+<g transform="translate(14 31) rotate(30)"><rect x="-3.5" y="-3.5" width="7" height="7" rx="1.6" fill="#5c0630"/><rect x="-3.5" y="-3.5" width="5" height="5" rx="1.4" fill="#96145a"/></g>
+<g transform="translate(32 14) rotate(20)"><ellipse rx="3.6" ry="2.5" fill="#e8a583"/><ellipse cx="-.6" cy="-.5" rx="2.4" ry="1.4" fill="#f9d3bb"/></g>
+<g transform="translate(23 28.5) rotate(-30)"><ellipse rx="3.6" ry="2.5" fill="#e8a583"/><ellipse cx="-.6" cy="-.5" rx="2.4" ry="1.4" fill="#f9d3bb"/></g>
+<g transform="translate(39 38) rotate(35)"><ellipse rx="3.6" ry="2.5" fill="#e8a583"/><ellipse cx="-.6" cy="-.5" rx="2.4" ry="1.4" fill="#f9d3bb"/></g>
+<g transform="translate(50 42) rotate(-50)"><ellipse rx="3.6" ry="2.5" fill="#e8a583"/><ellipse cx="-.6" cy="-.5" rx="2.4" ry="1.4" fill="#f9d3bb"/></g>
+<path transform="translate(44 20) rotate(35) scale(1)" d="M0 8V-7M0 3l-5-4M0 3l5-4M0-1l-4-4M0-1l4-4" fill="none" stroke="#7cc04f" stroke-width="2" stroke-linecap="round"/>
+<g fill="#d9dee3"><circle cx="24.5" cy="43.5" r="8"/><circle cx="33" cy="47" r="5"/></g>
+<g fill="#fff"><circle cx="23.5" cy="42.5" r="7.5"/><circle cx="32.3" cy="46" r="4.6"/><circle cx="28" cy="37.5" r="4.5"/></g>
+<path transform="translate(24 43) rotate(-40) scale(0.6)" d="M0 8V-7M0 3l-5-4M0 3l5-4M0-1l-4-4M0-1l4-4" fill="none" stroke="#7cc04f" stroke-width="2" stroke-linecap="round"/>
+</svg>
